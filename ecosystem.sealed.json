@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-media-analytics-engine",
+  "iv": "U72kZNPsVVl-b8Px",
+  "authTag": "fw5_4kMxhBfqm7XRs8Ascg",
+  "ciphertext": "6b9xa22e3CCP48sm68uoQAKJ3yEP4VNom1qkc4Mdv4VhzwHPTQBKhtsiwQCUxYMDDzHpMFc4AEV7SA-oeO2gsJcP192rfY2bAq-xhdP9vV3In-_QPXOb0B1s41RciU-elD_06qzU6WdcxOuo4rMLsjpfBQsR3qTml66CVKmxjacn3ClaBSpjd9ZEM2T4QJOihG_PL1sYg32v2ZqkVpdc-VCfzc_jNKZYZokZ1W2Sf8YvL-SvzOYhVEZpWlmg-XL0IyZzGK7aOKQMglEqfMbNdRSHhyhj1n-z7ost_8W9Zsoo-j3v4EV3OvknraEJ9y7OxfLtFCtfAlEsCbNm_dN4S1P_W8rJmYqmDOaFOHceRWZWcUFKFXa76XjS2e6KCz-KpvnB6TiL33NZ3gvJ2kKSQnCyZ2ZfKdclxKIo4wVHcKNJHUgOuAy_CQi7hp7YfL2p4iT_zyJDlDYLegwikt-xX_Mp66Nmu0gppkceLF0xZcn5bhz-GFntIiiiWHD7JHCFA5-Hn6qAAAew2s8s0HqxW8OTeiheWKvmZnxBX8IZaH-RXBjyiyXwKRPatHYa222q8SMn3_Op1PmfJDfi00MBkfIDN5jzTIlaW1OtHM1jpTBW_Tx9DjFoKIqR6G3xaW5p_Pc2W8Gmft2f97O2ZfLaIYOUofceGY3U4dAT6Rau9aQCSH2BZ7gdzQ5dB9JXWox2oppVjCOsIER6ar6qZPWKbqxLhZicZMkQ_MHQLIS9YW8eC3M7fOq2mEd7QwDqdUocof_H-g",
+  "encryptedAt": "2026-12-11T09:55:38.310Z"
+}
